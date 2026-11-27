@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://semantic-seo.github.io/cleaning-wajhat-mbany-wlwhat-aalanyh-uae-2/sitemap.xml
